@@ -1,0 +1,18 @@
+{
+  "plugins": [
+    "livereload",
+    "highlight",
+    "search",
+    "lunr",
+    "sharing",
+    "fontsettings",
+    "theme-default"
+  ],
+  "pluginsConfig": {
+    "fontsettings": {
+      "theme": "white",
+      "family": "sans",
+      "size": 2
+    }
+  }
+}
